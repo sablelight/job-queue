@@ -19,7 +19,6 @@
    - Click "Report a vulnerability"
    - Fill in the details
 
-2. **Email**: `` with subject `[SECURITY] job-queue`
 
 ### What to Include
 
@@ -76,7 +75,7 @@ Vulnerabilities will be disclosed via:
 
 ## Contact
 
-For questions about this policy: ``
+For questions about this policy, open an issue in this repository.
 
 ---
 
